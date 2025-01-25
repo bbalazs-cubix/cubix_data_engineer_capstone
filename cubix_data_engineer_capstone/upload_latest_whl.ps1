@@ -1,6 +1,6 @@
 # Configuration
 $dbfsPath = "dbfs:/mnt/packages"
-$distPath = "C:/Users/balog/python_projects/cubix_data_engineer_capstone/dist" 
+$distPath = "C:/Users/balog/python_projects/cubix_data_engineer_capstone/dist"
 $profile = "cubix_live"
 
 # Step 1: Change to the project root and build the wheel using Poetry
