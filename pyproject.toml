@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "cubix-data-engineer-capstone"
-version = "0.2.1"
+version = "0.2.2"
 description = ""
 authors = ["bbalazs-cubix <balazs.balogh@cubixedu.com>"]
 readme = "README.md"
@@ -9,6 +9,7 @@ readme = "README.md"
 python = "^3.11"
 pyspark = "^3.5.4"
 numpy = "^1"
+delta-spark = "^3.3.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.4"
