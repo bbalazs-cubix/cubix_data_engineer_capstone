@@ -21,3 +21,4 @@ def scd1(spark: SparkSession, container_name: str, file_path: str, new_data: Dat
         .whenNotMatchedInsertAll()
         .execute()
     )
+    # github actions test
