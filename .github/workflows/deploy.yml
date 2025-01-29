@@ -48,7 +48,10 @@ jobs:
           export DATABRICKS_TOKEN=${{ secrets.DATABRICKS_TOKEN }}
         shell: bash
 
+      - name: List files for debugging
+        run: |
+          dir .\cubix_data_engineer_capstone\
+
       - name: Build and Deploy to Databricks
         run: |
-          ./cubix_data_engineer_capstone/deploy_to_databricks.ps1
-        shell: pwsh
+          pwsh -File .\cubix_data_engineer_capstone\deploy_to_databricks.ps1
