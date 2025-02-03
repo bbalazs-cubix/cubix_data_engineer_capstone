@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "cubix-data-engineer-capstone"
-version = "0.2.7"
+version = "0.2.8"
 description = ""
 authors = ["bbalazs-cubix <balazs.balogh@cubixedu.com>"]
 readme = "README.md"
