@@ -1,15 +1,17 @@
-[tool.poetry]
+[project]
 name = "cubix-data-engineer-capstone"
 version = "0.2.8"
 description = ""
-authors = ["bbalazs-cubix <balazs.balogh@cubixedu.com>"]
+authors = [
+    {name = "Balazs Balogh", email="balazs.balogh@cubixedu.com"}
+]
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.11"
-pyspark = "^3.5.4"
-numpy = "^1"
-delta-spark = "^3.3.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark (>=3.5.4)",
+    "numpy (>=1)",
+    "delta-spark (>=3.3.0)"
+]
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.4"
