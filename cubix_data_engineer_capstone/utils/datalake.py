@@ -37,12 +37,12 @@ def read_file_from_datalake(container_name: str, file_path: str, format: str) ->
 
 
 def write_file_to_datalake(
-        df: DataFrame,
-        container_name: str,
-        file_path: str,
-        format: str,
-        mode: str = "overwrite",
-        partition_by: list[str] = None
+    df: DataFrame,
+    container_name: str,
+    file_path: str,
+    format: str,
+    mode: str = "overwrite",
+    partition_by: list[str] = None
 ) -> None:
     """Writes a DataFrame to Azure Data Lake as a parquet / csv / delta format.
 

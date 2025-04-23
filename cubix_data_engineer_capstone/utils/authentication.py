@@ -21,9 +21,7 @@ def _create_authentication_config(tenant_id: str, client_id: str, client_secret:
 
 
 def authenticate() -> None:
-    """Authenticate the SparkSession using the predefined environment variables.
-
-    """
+    """Authenticate the SparkSession using the predefined environment variables."""
     tenant_id = os.getenv("AZURE_TENANT_ID")
     client_id = os.getenv("AZURE_CLIENT_ID")
     client_secret = os.getenv("AZURE_CLIENT_SECRET")
