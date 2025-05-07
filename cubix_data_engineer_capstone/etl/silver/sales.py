@@ -7,7 +7,7 @@ SALES_MAPPING = {
     "pk": "ProductKey",
     "ck": "CustomerKey",
     "dateofshipping": "ShipDate",
-    "oquantity": "OrderQuantity"
+    "oquantity": "OrderQuantity",
 }
 
 

@@ -20,9 +20,11 @@ pre-commit = "^4.0.1"
 pandas = "^2.2.3"
 
 [tool.pytest.ini_options]
-textpaths = ["./tests"]
+# pythonpath = ["src"]
+testpaths = ["./tests"]
 filterwarnings = ["ignore:DeprecationWarning"]
 addopts = "--disable-warnings -p no:warnings"
+
 
 [build-system]
 requires = ["poetry-core"]

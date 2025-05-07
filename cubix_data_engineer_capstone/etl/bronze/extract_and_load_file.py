@@ -6,7 +6,7 @@ def bronze_ingest(
         bronze_path: str,
         file_name: str,
         container_name: str,
-        partition_by: list[str]
+        partition_by: list[str] = None
 ):
     """Extract files from the source, and load them to the desired container.
 
