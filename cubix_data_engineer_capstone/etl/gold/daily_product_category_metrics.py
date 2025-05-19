@@ -15,7 +15,7 @@ def get_daily_product_category_metrics(wide_sales: DataFrame) -> DataFrame:
 
     return (
         wide_sales
-        .groupBy("EnglishProductCategoryName", "OrderDate")
+        .groupBy("EnglishProductCategoryName")
         .agg(
             sf.sum(sf.col("SalesAmount")).alias("SalesAmountSum"),
             sf.round(sf.avg(sf.col("SalesAmount")), 2).alias("SalesAmountAvg"),
