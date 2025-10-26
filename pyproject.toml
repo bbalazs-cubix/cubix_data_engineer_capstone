@@ -1,6 +1,6 @@
 [project]
 name = "cubix-data-engineer-capstone"
-version = "0.2.8"
+version = "0.2.11"
 description = ""
 authors = [
     {name = "Balazs Balogh", email="balazs.balogh@cubixedu.com"}
@@ -9,9 +9,11 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "pyspark (>=3.5.4)",
-    "numpy (>=1)",
-    "delta-spark (>=3.3.0)"
+    "numpy (>=1)"
 ]
+
+[project.optional-dependencies]
+delta = ["delta-spark>=3.3.0"]
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.4"
