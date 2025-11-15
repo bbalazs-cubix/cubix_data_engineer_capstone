@@ -40,7 +40,6 @@ def scd1_uc(spark: SparkSession, table_name: str, new_data: DataFrame, primary_k
     :param new_data:    DataFrame with the new data.
     :param primary_key: Column name used as primary key.
     """
-    # Load the Delta table from the volume
     delta_master = DeltaTable.forName(spark, table_name)
 
     (

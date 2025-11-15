@@ -602,4 +602,4 @@ delta = ["delta-spark"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "243296f74bd7824b06786f8206ddfc77de22c3c9888e34dddee393dacdb4ff11"
+content-hash = "bf77b811c425d9cdfb091dcecdc751a9e1eb470706c2dec7e63f26a7d4706f76"

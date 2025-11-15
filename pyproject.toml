@@ -1,6 +1,6 @@
 [project]
 name = "cubix-data-engineer-capstone"
-version = "0.2.11"
+version = "0.2.24"
 description = ""
 authors = [
     {name = "Balazs Balogh", email="balazs.balogh@cubixedu.com"}
@@ -22,11 +22,9 @@ pre-commit = "^4.0.1"
 pandas = "^2.2.3"
 
 [tool.pytest.ini_options]
-# pythonpath = ["src"]
 testpaths = ["./tests"]
 filterwarnings = ["ignore:DeprecationWarning"]
 addopts = "--disable-warnings -p no:warnings"
-
 
 [build-system]
 requires = ["poetry-core"]

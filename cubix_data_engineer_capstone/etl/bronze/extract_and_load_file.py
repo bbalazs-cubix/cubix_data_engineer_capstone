@@ -1,5 +1,5 @@
-from cubix_data_engineer_capstone.utils.datalake import read_file_from_datalake, write_file_to_datalake
 from cubix_data_engineer_capstone.utils.databricks import read_file_from_volume, write_file_to_volume
+from cubix_data_engineer_capstone.utils.datalake import read_file_from_datalake, write_file_to_datalake
 
 
 def bronze_ingest(
@@ -33,15 +33,14 @@ def bronze_ingest_volume(
         source_path: str,
         bronze_path: str,
         file_name: str,
-        partition_by: list[str] = None
+        partition_by: list[str] = None,
 ):
-    """
-    Bronze ingestion for UC Volumes environment.
+    """Extract files from the source, and load them to the Bronze volume.
 
-    :param source_path:   Directory path of the raw file in the volume
-    :param bronze_path:   Directory path for bronze output in the volume
-    :param file_name:     Name of the file, e.g. 'calendar.csv'
-    :param partition_by:  Optional partition columns
+    :param source_path:                 Path to source file.
+    :param bronze_path:                 Path to the bronze layer.
+    :param file_name:                   Name of the file to ingest.
+    :param partition_by:                Column(s) to partition on. "None" by default.
     """
     df = read_file_from_volume(f"{source_path}/{file_name}", "csv")
 

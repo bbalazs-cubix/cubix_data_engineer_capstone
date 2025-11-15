@@ -9,9 +9,10 @@ on:
 jobs:
   deploy:
     runs-on: windows-latest
-    env:
-      DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
-      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+    # Taken out when using Free Edition
+    # env:
+    #   DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+    #   DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v2
@@ -42,10 +43,11 @@ jobs:
         run: |
           poetry run pytest tests
 
-      - name: Install Databricks CLI
-        run: |
-          pip install databricks-cli
+      # Taken out when using Free Edition
+      # - name: Install Databricks CLI
+      #   run: |
+      #     pip install databricks-cli
 
-      - name: Build and Deploy to Databricks
-        run: |
-          pwsh -File .\cubix_data_engineer_capstone\upload_latest_whl.ps1
+      # - name: Build and Deploy to Databricks
+      #   run: |
+      #     pwsh -File .\cubix_data_engineer_capstone\upload_latest_whl.ps1
