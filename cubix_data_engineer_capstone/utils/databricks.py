@@ -9,7 +9,7 @@ def read_file_from_volume(full_path: str, format: str) -> DataFrame:
     :return:            DataFrame with the data.
     """
     if format not in ["csv", "parquet", "delta"]:
-        raise ValueError(f"Invalid format: {format}. Supported formates are: csv, parquet, delta.")
+        raise ValueError(f"Invalid format: {format}. Supported formats are: csv, parquet, delta.")
 
     spark = SparkSession.getActiveSession()
 
