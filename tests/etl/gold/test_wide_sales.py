@@ -6,7 +6,7 @@ import pyspark.sql.types as st
 import pyspark.testing as spark_testing
 from cubix_data_engineer_capstone.etl.gold.wide_sales import _join_master_tables, get_wide_sales
 
-# In the Live show VSCode's Test module here:
+# In the Live show VSCode's Test module:
 # - breakpoint on test_get_wide_sales' result and expected row
 # - results.show(), expected.show()
 
@@ -122,6 +122,7 @@ def test_join_master_tables(spark):
     expected = spark.createDataFrame(expected_data, expected_schema)
 
     spark_testing.assertDataFrameEqual(result, expected)
+
 
 @patch("cubix_data_engineer_capstone.etl.gold.wide_sales._join_master_tables")
 def test_get_wide_sales(mock_join_master_tables, spark, some_df):

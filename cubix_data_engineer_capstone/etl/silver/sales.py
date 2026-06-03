@@ -1,18 +1,19 @@
 import pyspark.sql.functions as sf
 from pyspark.sql import DataFrame
 
+
 SALES_MAPPING = {
-    "son": "SalesOrderNumber",
-    "orderdate": "OrderDate",
-    "pk": "ProductKey",
-    "ck": "CustomerKey",
-    "dateofshipping": "ShipDate",
-    "oquantity": "OrderQuantity",
+    "son":              "SalesOrderNumber",
+    "orderdate":        "OrderDate",
+    "pk":               "ProductKey",
+    "ck":               "CustomerKey",
+    "dateofshipping":   "ShipDate",
+    "oquantity":        "OrderQuantity",
 }
 
 
 def get_sales(sales_raw: DataFrame) -> DataFrame:
-    """Map and filtered Sales data.
+    """Map and filters Sales data.
 
     :param sales_raw:   Raw Sales data.
     :return:            Mapped and filtered Sales data.

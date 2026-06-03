@@ -2,19 +2,19 @@ import pyspark.sql.functions as sf
 from pyspark.sql import DataFrame
 
 CUSTOMERS_MAPPING = {
-    "ck": "CustomerKey",
-    "name": "Name",
-    "bdate": "BirthDate",
-    "ms": "MaritalStatus",
-    "gender": "Gender",
-    "income": "YearlyIncome",
-    "childrenhome": "NumberChildrenAtHome",
-    "occ": "Occupation",
-    "hof": "HouseOwnerFlag",
-    "nco": "NumberCarsOwned",
-    "addr1": "AddressLine1",
-    "addr2": "AddressLine2",
-    "phone": "Phone",
+    "ck":               "CustomerKey",
+    "name":             "Name",
+    "bdate":            "BirthDate",
+    "ms":               "MaritalStatus",
+    "gender":           "Gender",
+    "income":           "YearlyIncome",
+    "childrenhome":     "NumberChildrenAtHome",
+    "occ":              "Occupation",
+    "hof":              "HouseOwnerFlag",
+    "nco":              "NumberCarsOwned",
+    "addr1":            "AddressLine1",
+    "addr2":            "AddressLine2",
+    "phone":            "Phone",
 }
 
 

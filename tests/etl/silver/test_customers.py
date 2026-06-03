@@ -18,7 +18,7 @@ def test_get_customers(spark):
             ("1", "name_1", "1980-01-01", "M", "F", "50000", "0", "occ_1", "1", "1", "addr_1", "addr_2", "000-000-000", "extra_value"),  # noqa: E501
             # include - MaritalStatus / Gender = None, YearlyIncome = 50001
             ("2", "name_2", "1980-01-01", None, None, "50001", "0", "occ_2", "1", "1", "addr_3", "addr_4", "000-000-000", "extra_value"),  # noqa: E501
-            #
+            # include - MaritalStatus = S, Gender = M, YearlyIncome = 100001
             ("3", "name_3", "1980-01-01", "S", "M", "100001", "0", "occ_3", "1", "1", "addr_4", "addr_5", "000-000-000", "extra_value"),  # noqa: E501
         ],
         schema=[
